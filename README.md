@@ -32,6 +32,7 @@ Each of these takes a character from a text prompt or an image and gives you ani
 | [Retro Diffusion](https://retrodiffusion.ai/) | Pixel art | $0.50 for new accounts | Pay as you go from $5 | Yes |
 | [God Mode AI](https://www.godmodeai.co/) | Any style, from your image | 3 credits | $29/month, or $32 for 30 credits | Not listed |
 | [Scenario](https://www.scenario.com/) | Many models; sheets are pixel art | 50 credits a day, no commercial use | $15/month for 1,500 credits | Yes |
+| [FrameSprite](https://www.framesprite.com/) | Any style | 30 credits at sign-up, no card (3 generations at 10 credits each) | $9.99 for 500 credits (30-day membership, no auto-renewal) | Not listed |
 
 - [PixelLab](https://www.pixellab.ai/) - Pixel art drawn on a real pixel grid, inside Aseprite and Pixelorama, plus tilesets and maps.
 - [Ludo.ai](https://ludo.ai/) - Game-making suite with a sprite generator (641 motion presets, moves up to 5 seconds), 3D, audio, video and market research; Unity plugin.
@@ -45,6 +46,8 @@ Each of these takes a character from a text prompt or an image and gives you ani
 - [Retro Diffusion](https://retrodiffusion.ai/) - Pay-per-result pixel art images and animations, no subscription.
 - [God Mode AI](https://www.godmodeai.co/) - Animates a character image you already have; exports PNG sheets with JSON and MP4, with Spine listed.
 - [Scenario](https://www.scenario.com/) - General AI art platform for game studios with custom model training; sprite sheets are one feature.
+- [FrameSprite](https://www.framesprite.com/) - 2D game sprite sheets, GIFs and transparent PNG frames animated from a single character image (with optional 1–4 equipment references or 2–10s motion-reference video); includes guidance for Unity, Godot and Cocos.
+
 
 A longer write-up of each, with how to choose, is in [Best AI sprite sheet generators](https://spritecanvas.com/docs/best-ai-sprite-sheet-generators/) *(ours)*.
 
@@ -74,6 +77,7 @@ A longer write-up of each, with how to choose, is in [Best AI sprite sheet gener
 - [SpriteAI Sprite Sheet Slicer](https://spriteai.io/sprite-sheet-slicer) - Splits an evenly spaced sheet (with outer margin and frame gap controls) in the browser into a single PNG, a PNG frame ZIP, or an animated GIF, no account.
 - [Spritefy GIF to sprite sheet](https://spritefy.com/free-tools/gif-to-sprite-sheet) - Turns a GIF or short video into a sprite sheet; free account required to download.
 - [Spritefy sprite sheet cutter](https://spritefy.com/free-tools/sprite-sheet-cutter) - Cuts a sheet into frames or a GIF by grid; free account required to download.
+- [FrameSprite Free Sprite Sheet Tools](https://www.framesprite.com/tools/sprite-sheet) - Packs up to 128 PNG/JPG/WebP frames into a transparent PNG sheet, slices an evenly spaced sheet into a PNG ZIP, and resizes pixel art 2x–8x with nearest-neighbor scaling locally in the browser, no account.
 
 ## Free assets
 
