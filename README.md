@@ -2,7 +2,7 @@
 
 A curated list of tools for making animated 2D game sprites: AI generators that draw and animate characters, packers that build sprite sheets, editors for drawing frames by hand, free converters, and free assets you can ship.
 
-> **Disclosure:** this list is maintained by the team behind [SpriteCanvas](https://spritecanvas.com/) and [SpritePacker](https://spritepacker.app/), which appear below and are marked *(ours)*. We list what each tool is best at, including where others beat us. Prices and free allowances were checked on 2026-11-03 (SpriteCanvas on 2026-11-05, Spritefy and new additions on 2026-11-15) on each tool's own site; they change, so check before you buy. Corrections and additions are welcome, see [Contributing](#contributing).
+> **Disclosure:** this list is maintained by the team behind [SpriteCanvas](https://spritecanvas.com/) and [SpritePacker](https://spritepacker.app/), which appear below and are marked *(ours)*. We list what each tool is best at, including where others beat us. Prices and free allowances were checked on 2026-11-03 (SpriteCanvas on 2026-11-05, Spritefy and new additions on 2026-11-15, FrameSprite on 2026-12-09, SpriteForge on 2026-12-11) on each tool's own site; they change, so check before you buy. Corrections and additions are welcome, see [Contributing](#contributing).
 
 ## Contents
 
@@ -33,6 +33,7 @@ Each of these takes a character from a text prompt or an image and gives you ani
 | [God Mode AI](https://www.godmodeai.co/) | Any style, from your image | 3 credits | $29/month, or $32 for 30 credits | Not listed |
 | [Scenario](https://www.scenario.com/) | Many models; sheets are pixel art | 50 credits a day, no commercial use | $15/month for 1,500 credits | Yes |
 | [FrameSprite](https://www.framesprite.com/) | Any style | 30 credits at sign-up, no card (3 generations at 10 credits each) | $9.99 for 500 credits (30-day membership, no auto-renewal) | Not listed |
+| [SpriteForge](https://tryspriteforge.com/) | Pixel art | 25 free credits weekly, no signup | $5 one-time pack, or $15/month ($10/month holiday sale) | REST API & MCP on paid packs ($5+) |
 
 - [PixelLab](https://www.pixellab.ai/) - Pixel art drawn on a real pixel grid, inside Aseprite and Pixelorama, plus tilesets and maps.
 - [Ludo.ai](https://ludo.ai/) - Game-making suite with a sprite generator (641 motion presets, moves up to 5 seconds), 3D, audio, video and market research; Unity plugin.
@@ -47,6 +48,7 @@ Each of these takes a character from a text prompt or an image and gives you ani
 - [God Mode AI](https://www.godmodeai.co/) - Animates a character image you already have; exports PNG sheets with JSON and MP4, with Spine listed.
 - [Scenario](https://www.scenario.com/) - General AI art platform for game studios with custom model training; sprite sheets are one feature.
 - [FrameSprite](https://www.framesprite.com/) - 2D game sprite sheets, GIFs and transparent PNG frames animated from a single character image (with optional 1–4 equipment references or 2–10s motion-reference video); includes guidance for Unity, Godot and Cocos.
+- [SpriteForge](https://tryspriteforge.com/) - Static pixel art sprites, 128x128 isometric dioramas and portrait scenes with a built-in pixel editor, transparent PNG and `.aseprite` export, plus a paid-credit REST API and MCP server.
 
 
 A longer write-up of each, with how to choose, is in [Best AI sprite sheet generators](https://spritecanvas.com/docs/best-ai-sprite-sheet-generators/) *(ours)*.
