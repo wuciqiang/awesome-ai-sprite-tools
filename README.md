@@ -2,7 +2,7 @@
 
 A curated list of tools for making animated 2D game sprites: AI generators that draw and animate characters, packers that build sprite sheets, editors for drawing frames by hand, free converters, and free assets you can ship.
 
-> **Disclosure:** this list is maintained by the team behind [SpriteCanvas](https://spritecanvas.com/) and [SpritePacker](https://spritepacker.app/), which appear below and are marked *(ours)*. We list what each tool is best at, including where others beat us. Prices and free allowances were checked on 2026-11-03 (SpriteCanvas on 2026-11-05, Spritefy and new additions on 2026-11-15, FrameSprite on 2026-12-09, SpriteForge on 2026-12-11) on each tool's own site; they change, so check before you buy. Corrections and additions are welcome, see [Contributing](#contributing).
+> **Disclosure:** this list is maintained by the team behind [SpriteCanvas](https://spritecanvas.com/) and [SpritePacker](https://spritepacker.app/), which appear below and are marked *(ours)*. We list what each tool is best at, including where others beat us. Prices and free allowances were checked on 2026-11-03 (Spritefy and new additions on 2026-11-15, FrameSprite on 2026-12-09, SpriteCanvas and SpriteForge on 2026-12-11) on each tool's own site; they change, so check before you buy. Corrections and additions are welcome, see [Contributing](#contributing).
 
 ## Contents
 
@@ -23,7 +23,7 @@ Each of these takes a character from a text prompt or an image and gives you ani
 | [PixelLab](https://www.pixellab.ai/) | Pixel art | 40 fast generations, then 5 a day | $12/month for 2,000 generations | Yes, free accounts too |
 | [Ludo.ai](https://ludo.ai/) | Any style | 30 trial credits; downloads watermarked | $20/month for 250 credits | $50 Pro plan |
 | [AutoSprite](https://www.autosprite.io/) | Any style | 15 credits a month plus 3 a day | $12/month for 500 credits | $29 Pro plan |
-| [SpriteCanvas](https://spritecanvas.com/) *(ours)* | Any style | 40 credits at sign-up (7 days), then 3 a day that save up to 12 | $12/month, or $5 one-time pack | MCP server, free accounts too |
+| [SpriteCanvas](https://spritecanvas.com/) *(ours)* | Any style | Up to 30 welcome credits for eligible new accounts (14 ready for 7 days, 16 unlocked with any purchase; no daily credits; exports need any pack or plan) | $5 one-time pack (100 credits), or $12/month (500 credits) | REST API & MCP server, free accounts too |
 | [Gamelabs Studio](https://gamelabstudio.co/) | Any style | 20 credits | $10/month for 120 credits | All paid plans |
 | [SpriteLab](https://spritelab.dev/) | Pixel art | 25 credits plus 5 a day | $7.99 for 400 credits | Yes |
 | [Sprite AI](https://www.sprite-ai.art/) | Pixel art | 15 generations | $8/month for 100 tokens | Yes |
@@ -38,7 +38,7 @@ Each of these takes a character from a text prompt or an image and gives you ani
 - [PixelLab](https://www.pixellab.ai/) - Pixel art drawn on a real pixel grid, inside Aseprite and Pixelorama, plus tilesets and maps.
 - [Ludo.ai](https://ludo.ai/) - Game-making suite with a sprite generator (641 motion presets, moves up to 5 seconds), 3D, audio, video and market research; Unity plugin.
 - [AutoSprite](https://www.autosprite.io/) - Character animations with engine presets for Unreal, GameMaker and RPG Maker, and an MCP server on Pro.
-- [SpriteCanvas](https://spritecanvas.com/) *(ours)* - Characters in any art style animated from 5-second generated clips, with frame picking, loop check, foot pivot and a playable test stage; exports tested in Phaser and PixiJS and verified in Godot 4, Unity not verified yet.
+- [SpriteCanvas](https://spritecanvas.com/) *(ours)* - Characters in any art style animated from 5-second generated clips, with frame picking, loop check, foot pivot, 2D normal maps, 47-tile autotiles and a playable test stage; exports tested in Phaser and PixiJS, verified in Godot 4, and imported into Unity 6.6 and 2022.2 via a free editor script.
 - [Gamelabs Studio](https://gamelabstudio.co/) - Any-style characters with sprite sheet, MP4 and WebM export; API and MCP on every paid plan.
 - [SpriteLab](https://spritelab.dev/) - Low-cost pixel art characters and animations; commercial use on every plan.
 - [Sprite AI](https://www.sprite-ai.art/) - Pixel art generator with a built-in pixel editor and an Aseprite plugin.
@@ -75,6 +75,8 @@ A longer write-up of each, with how to choose, is in [Best AI sprite sheet gener
 - [SpritePacker GIF to sprite sheet](https://spritepacker.app/tools/gif-to-sprite-sheet) *(ours)* - Turns a GIF into a sheet, and [back again](https://spritepacker.app/tools/sprite-sheet-to-gif).
 - [SpriteCanvas video to sprite sheet](https://spritecanvas.com/video-to-sprite-sheet/) *(ours)* - Turns an MP4 or WebM clip into a sprite sheet in the browser, no account.
 - [SpriteCanvas sprite sheet slicer](https://spritecanvas.com/sprite-sheet-slicer/) *(ours)* - Slices a sheet by grid into frames, no account.
+- [SpriteCanvas 2D normal map generator](https://spritecanvas.com/tools/2d-normal-map/) *(ours)* - Generates 2D normal maps from sprite silhouettes with per-cell sheet isolation and live torch preview in the browser, no account.
+- [SpriteCanvas 47-tile autotile generator](https://spritecanvas.com/tileset-generator/) *(ours)* - Builds Blob-47 and 16-tile autotiles with paired normal maps, 1px edge extrude and Godot 4 `.tres` / Tiled `.tsx` export in the browser, no account.
 - [PixelArtHive Pixel Art Upscaler](https://pixelarthive.com/pixel-art-upscaler) - Scales pixel art and animated GIFs up (2x to 32x) or down without blur locally in the browser, exporting PNG, animated GIF, PNG frames in a ZIP, or a single-layer .aseprite file, no account.
 - [SpriteAI Sprite Sheet Slicer](https://spriteai.io/sprite-sheet-slicer) - Splits an evenly spaced sheet (with outer margin and frame gap controls) in the browser into a single PNG, a PNG frame ZIP, or an animated GIF, no account.
 - [Spritefy GIF to sprite sheet](https://spritefy.com/free-tools/gif-to-sprite-sheet) - Turns a GIF or short video into a sprite sheet; free account required to download.
@@ -86,12 +88,13 @@ A longer write-up of each, with how to choose, is in [Best AI sprite sheet gener
 - [Kenney](https://kenney.nl/assets) - Thousands of CC0 game assets, including 2D characters and tiles.
 - [OpenGameArt](https://opengameart.org/) - Community art library; licenses vary, so filter by CC0 or check each one.
 - [itch.io free game assets](https://itch.io/game-assets/free) - Free sprite packs from many artists; read each pack's license.
-- [SpriteCanvas free sprite sheets](https://spritecanvas.com/free-sprite-sheets/) *(ours)* - CC0 animated characters in both directions with a Godot 4 scene, plus effects, monsters and props, also on [itch.io](https://spritecanvas.itch.io/).
+- [SpriteCanvas free sprite sheets](https://spritecanvas.com/free-sprite-sheets/) *(ours)* - 17 CC0 packs of animated characters in both directions with a Godot 4 scene, plus effects, monsters and props, also on [itch.io](https://spritecanvas.itch.io/).
 
 ## Guides
 
 - [What is a sprite sheet](https://spritecanvas.com/docs/what-is-a-sprite-sheet/) *(ours)* - Frames, atlases, pivots and frame timing explained.
 - [Godot sprite sheet animation](https://spritecanvas.com/docs/godot-sprite-sheet-animation/) *(ours)* - Importing a sheet into Godot 4 step by step.
+- [Unity sprite sheet animation](https://spritecanvas.com/docs/unity-sprite-sheet-animation/) *(ours)* - Importing PNG sheets and JSON pivots as Unity `AnimationClip`s with a free editor script.
 - [Sprite sheet export troubleshooting](https://spritepacker.app/blog/sprite-sheet-export-troubleshooting) *(ours)* - Fixing blurry, shifted or bleeding frames after export.
 
 ## Contributing
