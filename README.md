@@ -82,6 +82,8 @@ A longer write-up of each, with how to choose, is in [Best AI sprite sheet gener
 - [Spritefy GIF to sprite sheet](https://spritefy.com/free-tools/gif-to-sprite-sheet) - Turns a GIF or short video into a sprite sheet; free account required to download.
 - [Spritefy sprite sheet cutter](https://spritefy.com/free-tools/sprite-sheet-cutter) - Cuts a sheet into frames or a GIF by grid; free account required to download.
 - [FrameSprite Free Sprite Sheet Tools](https://www.framesprite.com/tools/sprite-sheet) - Packs up to 128 PNG/JPG/WebP frames into a transparent PNG sheet, slices an evenly spaced sheet into a PNG ZIP, and resizes pixel art 2x–8x with nearest-neighbor scaling locally in the browser, no account.
+- [Unity Sprite Sheet Slicer and Pivot Calculator](https://spritesheetmaker.io/unity-sprite-sheet-slicer-and-pivot-calculator) - Calculates Unity Multiple-mode slice rectangles and normalized pivots from a grid, with JSON, CSV and C# importer snippet exports.
+
 
 ## Free assets
 
