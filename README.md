@@ -2,7 +2,7 @@
 
 A curated list of tools for making animated 2D game sprites: AI generators that draw and animate characters, packers that build sprite sheets, editors for drawing frames by hand, free converters, and free assets you can ship.
 
-> **Note:** Prices and free allowances were checked on each tool's own site (initial pass 2026-11-03; Spritefy and new additions 2026-11-15; FrameSprite 2026-12-09; SpriteCanvas and SpriteForge 2026-12-11; PerchPins 2026-12-13). Plans and quotas change often, so check before you buy. Corrections and additions are welcome; see [Contributing](#contributing).
+> **Note:** Prices and free allowances were checked on each tool's own site (initial pass 2026-11-03; Spritefy and new additions 2026-11-15; FrameSprite 2026-12-09; SpriteCanvas and SpriteForge 2026-12-11; PerchPins 2026-12-13; SpriteRelay, LightCanvas and Pondspool 2026-12-28). Plans and quotas change often, so check before you buy. Corrections and additions are welcome; see [Contributing](#contributing).
 
 ## Contents
 
@@ -58,6 +58,7 @@ A longer write-up of each, with how to choose, is in [Best AI sprite sheet gener
 - [TexturePacker](https://www.codeandweb.com/texturepacker) - Desktop packer with the largest exporter catalog and command-line builds; $49.99 one-time, free trial.
 - [Free Texture Packer](https://free-tex-packer.com/) - Free, open source packer for the browser or desktop with many export formats.
 - [Leshy SpriteSheet Tool](https://www.leshylabs.com/apps/sstool/) - Free browser packer that also edits existing atlases; XML, JSON, CSS and ImageMagick maps.
+- [LightCanvas PNG Sprite Sheet Maker](https://lightcanvasai.com/en/how-to-make-game-icons/#sprite-sheet) - Free browser tool that packs up to 32 PNGs locally without an account or upload, with a visual-weight balancing option and a ZIP export containing the atlas, JSON frame coordinates and individual PNGs.
 - [SpritePacker](https://spritepacker.app/) - Free browser packer; trims edges, previews the loop and exports Phaser and PixiJS JSON, Unity XML or CSS without uploading your images.
 - [Spriteframe](https://sprite.jiyiblog.com/) - Free browser packer for packing a PNG sequence or GIF into a sprite sheet with normalized frame canvases, previewing playback, and exporting a transparent PNG sheet with JSON frame coordinates or a Godot 4 SpriteFrames resource locally, no account.
 
@@ -67,6 +68,7 @@ A longer write-up of each, with how to choose, is in [Best AI sprite sheet gener
 - [LibreSprite](https://libresprite.github.io/) - Free, open source fork of the last GPL version of Aseprite.
 - [Pixelorama](https://orama-interactive.itch.io/pixelorama) - Free, open source pixel art editor built with Godot.
 - [Piskel](https://www.piskelapp.com/) - Free, open source sprite editor in the browser, exporting GIFs and PNG sheets.
+- [SpriteRelay](https://www.spriterelay.com/) - Local stdio MCP server that connects Claude, Cursor, Codex and other MCP clients to Aseprite for editing real `.aseprite` files (layers, frames, animation tags, palettes, slices and tilemaps) live with native undo or via staged CLI copies with previews, backups and rollback; one-time purchase ($7.99 CLI, $11.99 Live, $14.99 Complete; licensed Aseprite required; free sample packs on itch.io).
 
 ## Free converters and slicers
 
@@ -78,6 +80,7 @@ A longer write-up of each, with how to choose, is in [Best AI sprite sheet gener
 - [SpriteCanvas 2D normal map generator](https://spritecanvas.com/tools/2d-normal-map/) - Generates 2D normal maps from sprite silhouettes with per-cell sheet isolation and live torch preview in the browser, no account.
 - [SpriteCanvas 47-tile autotile generator](https://spritecanvas.com/tileset-generator/) - Builds Blob-47 and 16-tile autotiles with paired normal maps, 1px edge extrude and Godot 4 `.tres` / Tiled `.tsx` export in the browser, no account.
 - [PixelArtHive Pixel Art Upscaler](https://pixelarthive.com/pixel-art-upscaler) - Scales pixel art and animated GIFs up (2x to 32x) or down without blur locally in the browser, exporting PNG, animated GIF, PNG frames in a ZIP, or a single-layer .aseprite file, no account.
+- [Pondspool](https://keepsakeshuffle.itch.io/pondspool) - Offline browser and CLI converter that exports one regular-grid PNG or Tiled tileset animation at a time for free as a PNG strip, Godot 4.6 TileSet and `mapping.json` while keeping repeated frames and per-frame durations; optional Studio ($6.99 one-time) batches all animations and preserves prior Tiled row order on updates.
 - [SpriteAI Sprite Sheet Slicer](https://spriteai.io/sprite-sheet-slicer) - Splits an evenly spaced sheet (with outer margin and frame gap controls) in the browser into a single PNG, a PNG frame ZIP, or an animated GIF, no account.
 - [Spritefy GIF to sprite sheet](https://spritefy.com/free-tools/gif-to-sprite-sheet) - Turns a GIF or short video into a sprite sheet; free account required to download.
 - [Spritefy sprite sheet cutter](https://spritefy.com/free-tools/sprite-sheet-cutter) - Cuts a sheet into frames or a GIF by grid; free account required to download.
