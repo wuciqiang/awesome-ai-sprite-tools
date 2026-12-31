@@ -2,7 +2,7 @@
 
 A curated list of tools for making animated 2D game sprites: AI generators that draw and animate characters, packers that build sprite sheets, editors for drawing frames by hand, free converters, and free assets you can ship.
 
-> **Note:** Prices and free allowances were checked on each tool's own site (initial pass 2026-11-03; Spritefy and new additions 2026-11-15; FrameSprite 2026-12-09; SpriteCanvas and SpriteForge 2026-12-11; PerchPins 2026-12-13; SpriteRelay, LightCanvas and Pondspool 2026-12-28). Plans and quotas change often, so check before you buy. Corrections and additions are welcome; see [Contributing](#contributing).
+> **Note:** Prices and free allowances were checked on each tool's own site (initial pass 2026-11-03; Spritefy and new additions 2026-11-15; FrameSprite 2026-12-09; SpriteCanvas and SpriteForge 2026-12-11; PerchPins 2026-12-13; SpriteRelay, LightCanvas and Pondspool 2026-12-28; Celgrid 2026-12-31). Plans and quotas change often, so check before you buy. Corrections and additions are welcome; see [Contributing](#contributing).
 
 ## Contents
 
@@ -34,6 +34,7 @@ Each of these takes a character from a text prompt or an image and gives you ani
 | [Scenario](https://www.scenario.com/) | Many models; sheets are pixel art | 50 credits a day, no commercial use | $15/month for 1,500 credits | Yes |
 | [FrameSprite](https://www.framesprite.com/) | Any style | 30 credits at sign-up, no card (3 generations at 10 credits each) | $9.99 for 500 credits (30-day membership, no auto-renewal) | Not listed |
 | [SpriteForge](https://tryspriteforge.com/) | Pixel art | 25 free credits weekly, no signup | $5 one-time pack, or $15/month ($10/month holiday sale) | REST API & MCP on paid packs ($5+) |
+| [Celgrid](https://celgrid.ai/) | Pixel art | 25 credits at sign-up, no card; the pixel editor and engine exports are free without an account | $5 one-time pack (150 credits), or $19/month (750 credits) | REST API & MCP server, free accounts too |
 
 - [SpriteCanvas](https://spritecanvas.com/) - Characters in any art style animated from 5-second generated clips, with frame picking, loop check, foot pivot, 2D normal maps, 47-tile autotiles and a playable test stage; exports tested in Phaser and PixiJS, verified in Godot 4, and imported into Unity 6.6 and 2022.2 via a free editor script.
 - [PixelLab](https://www.pixellab.ai/) - Pixel art drawn on a real pixel grid, inside Aseprite and Pixelorama, plus tilesets and maps.
@@ -49,6 +50,7 @@ Each of these takes a character from a text prompt or an image and gives you ani
 - [Scenario](https://www.scenario.com/) - General AI art platform for game studios with custom model training; sprite sheets are one feature.
 - [FrameSprite](https://www.framesprite.com/) - 2D game sprite sheets, GIFs and transparent PNG frames animated from a single character image (with optional 1–4 equipment references or 2–10s motion-reference video); includes guidance for Unity, Godot and Cocos.
 - [SpriteForge](https://tryspriteforge.com/) - Static pixel art sprites, 128x128 isometric dioramas and portrait scenes with a built-in pixel editor, transparent PNG and `.aseprite` export, plus a paid-credit REST API and MCP server.
+- [Celgrid](https://celgrid.ai/) - Pixel art sprites and animations up to 128x128 with a built-in pixel editor (layers, timeline, onion skin); exports Godot 4 SpriteFrames, a Unity importer, Phaser 3 atlases and Aseprite JSON.
 
 
 A longer write-up of each, with how to choose, is in [Best AI sprite sheet generators](https://spritecanvas.com/docs/best-ai-sprite-sheet-generators/).
